@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esteban Bedoya Ruiz | Diseñador Gráfico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">EBR<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#lunata">Lunata</a></li>
+                <li><a href="#shecho-tv">SHECHO TV</a></li>
+                <li><a href="#aplicacion">Aplicación Web</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sección de inicio/Hero -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-text">Hola, soy <span class="highlight">Esteban Bedoya Ruiz</span></h1>
+                <h2 class="hero-subtitle">Diseñador Gráfico & Editor Multimedia</h2>
+                <p class="hero-description">Creo experiencias visuales impactantes que combinan diseño, creatividad y funcionalidad.</p>
+                <div class="hero-buttons">
+                    <a href="#lunata" class="btn btn-primary">Ver mis trabajos</a>
+                    <a href="mailto:galver20031@gmail.com" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <div class="floating-shape shape1"></div>
+                    <div class="floating-shape shape2"></div>
+                    <div class="floating-shape shape3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="section about">
+        <div class="container">
+            <h2 class="section-title">Sobre <span class="highlight">Mí</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">Tengo <span class="highlight">25 años</span> y soy apasionado del diseño gráfico, la edición de video y el desarrollo web.</p>
+                    <p>Mi experiencia en <strong>Telecomunicaciones Lunata</strong> me permitió desarrollar múltiples habilidades:</p>
+                    <ul class="app-features">
+                        <li><i class="fas fa-check-circle"></i> <strong>Diseño Gráfico y Publicidad:</strong> Creación de volantes, banners y materiales publicitarios para el posicionamiento visual de la empresa.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Diseño para Redes Sociales:</strong> Desarrollo de contenido visual para plataformas digitales.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Rotulación Comercial:</strong> Diseño e implementación de material de rotulación.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Gestión y Soluciones para Clientes:</strong> Brindé soporte integral para trámites en línea y resolución de problemas técnicos.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Reparación y Mantenimiento:</strong> Diagnóstico y solución de fallos técnicos en equipos de escritorio.</li>
+                    </ul>
+                    <p>En mis tiempos libres me dedico a crear contenido audiovisual para YouTube en el canal <strong>SHECHO TV</strong>.</p>
+                    <p><strong>Aclaración:</strong> Mis proyectos de desarrollo web y aplicaciones fueron realizados con asistencia de inteligencia artificial, combinando mis ideas con herramientas de IA para implementación técnica.</p>
+                    
+                    <div class="skills">
+                        <h3>Mis habilidades</h3>
+                        <div class="skill-items">
+                            <span class="skill">Diseño Gráfico</span>
+                            <span class="skill">Edición de Video</span>
+                            <span class="skill">After Effects</span>
+                            <span class="skill">HTML/CSS/JS</span>
+                            <span class="skill">Flask</span>
+                            <span class="skill">UI/UX</span>
+                            <span class="skill">Soporte Técnico</span>
+                            <span class="skill">Publicidad Digital</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-border"></div>
+                        <div class="image-placeholder">
+                            <img src="images/perfil.png" alt="Esteban Bedoya Ruiz">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Lunata -->
+    <section id="lunata" class="section lunata-section">
+        <div class="container">
+            <h2 class="section-title">Experiencia en <span class="highlight">Lunata</span></h2>
+            <p class="section-subtitle">Diseños para redes sociales y rotulación comercial</p>
+            
+            <div class="lunata-tabs">
+                <button class="tab-btn active" data-tab="disenos">Diseños Redes Sociales (15)</button>
+                <button class="tab-btn" data-tab="rotulacion">Rotulación Comercial (4)</button>
+            </div>
+            
+            <!-- Galería de diseños para redes sociales -->
+            <div id="disenos" class="tab-content active">
+                <div class="gallery" id="disenos-gallery">
+                    <!-- Imágenes cargadas desde JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Galería de rotulación comercial -->
+            <div id="rotulacion" class="tab-content">
+                <div class="gallery" id="rotulacion-gallery">
+                    <!-- Imágenes cargadas desde JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección SHECHO TV -->
+    <section id="shecho-tv" class="section shecho-section">
+        <div class="container">
+            <h2 class="section-title">SHECHO <span class="highlight">TV</span></h2>
+            <p class="section-subtitle">Edición de video, creación de contenido y diseño de miniaturas</p>
+            
+            <div class="shecho-header">
+                <div class="logo-animation">
+                    <div class="logo-container">
+                        <div class="shecho-logo">
+                            <span>S</span><span>H</span><span>E</span><span>C</span><span>H</span><span>O</span>
+                        </div>
+                        <div class="tv-text">TV</div>
+                    </div>
+                </div>
+                <div class="shecho-info">
+                    <p>Administro y creo contenido para el canal de YouTube <strong>SHECHO TV</strong>, donde realizo edición de videos, creación de shorts/reels y diseño de miniaturas.</p>
+                </div>
+            </div>
+            
+            <!-- Miniaturas de videos -->
+            <div class="thumbnails-section">
+                <h3>Miniaturas diseñadas</h3>
+                <div class="thumbnails" id="thumbnails-container">
+                    <!-- Miniaturas cargadas desde JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Videos incrustados -->
+            <div class="videos-section">
+                <h3>Videos editados</h3>
+                <div class="videos-container">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/VXmVD6hjykQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/SaUZnU2_zK8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Aplicación Web -->
+    <section id="aplicacion" class="section app-section">
+        <div class="container">
+            <h2 class="section-title">Aplicación <span class="highlight">Web</span></h2>
+            <p class="section-subtitle">Visor centralizado de correos electrónicos desarrollado con Flask</p>
+            
+            <div class="app-content">
+                <div class="app-description">
+                    <h3>Visor Centralizado de Correos Electrónicos</h3>
+                    <p>Aplicación web segura desarrollada con Flask que permite gestionar múltiples cuentas de correo electrónico desde una única interfaz.</p>
+                    
+                    <h4>Funcionalidades principales</h4>
+                    <ul class="app-features">
+                        <li><i class="fas fa-check-circle"></i> Acceso unificado a múltiples proveedores de correo (Gmail, Outlook, Yahoo, etc.)</li>
+                        <li><i class="fas fa-check-circle"></i> Interfaz intuitiva con vista previa de correos</li>
+                        <li><i class="fas fa-check-circle"></i> Búsqueda avanzada en todos los buzones simultáneamente</li>
+                        <li><i class="fas fa-check-circle"></i> Respuestas rápidas y plantillas personalizables</li>
+                    </ul>
+                    
+                    <div class="tech-stack">
+                        <h4>Tecnologías utilizadas:</h4>
+                        <div class="tech-icons">
+                            <span class="tech-icon"><i class="fab fa-python"></i> Python/Flask</span>
+                            <span class="tech-icon"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="tech-icon"><i class="fab fa-html5"></i> HTML5/CSS</span>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <a href="https://newluna2.com/login" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i> Ver aplicación en vivo
+                        </a>
+                        <a href="mailto:galver20031@gmail.com?subject=Consulta sobre aplicación web" class="btn btn-secondary" style="margin-left: 15px;">
+                            <i class="fas fa-info-circle"></i> Más información
+                        </a>
+                    </div>
+                </div>
+                <div class="app-preview">
+                    <div class="app-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-dots">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <div class="mockup-title">Mail Central - Visor de Correos</div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="inbox-sidebar">
+                                <div class="inbox-item active">
+                                    <i class="fas fa-inbox"></i> Bandeja de entrada
+                                </div>
+                                <div class="inbox-item">
+                                    <i class="fas fa-star"></i> Destacados
+                                </div>
+                                <div class="inbox-item">
+                                    <i class="fas fa-paper-plane"></i> Enviados
+                                </div>
+                                <div class="inbox-item">
+                                    <i class="fas fa-trash"></i> Papelera
+                                </div>
+                            </div>
+                            <div class="email-list">
+                                <div class="email-item unread">
+                                    <div class="email-sender">Cliente Lunata</div>
+                                    <div class="email-subject">Nuevo diseño para redes sociales</div>
+                                    <div class="email-time">Hace 2 horas</div>
+                                </div>
+                                <div class="email-item unread">
+                                    <div class="email-sender">YouTube Studio</div>
+                                    <div class="email-subject">Tu video tiene 1000 vistas</div>
+                                    <div class="email-time">Hace 5 horas</div>
+                                </div>
+                                <div class="email-item">
+                                    <div class="email-sender">GitHub</div>
+                                    <div class="email-subject">Nuevo commit en proyecto web</div>
+                                    <div class="email-time">Ayer</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">EBR<span>.</span></div>
+                <p>Diseñador Gráfico & Editor Multimedia</p>
+                <p><i class="fas fa-envelope"></i> galver20031@gmail.com</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="copyright">&copy; 2023 Esteban Bedoya Ruiz. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para imágenes -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+            <div class="image-caption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
